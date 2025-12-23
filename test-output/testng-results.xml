@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-23T11:28:27 IST" name="Suite" finished-at="2025-12-23T11:28:40 IST" duration-ms="12507">
+    <groups>
+    </groups>
+    <test started-at="2025-12-23T11:28:27 IST" name="saucedemo" finished-at="2025-12-23T11:28:40 IST" duration-ms="12507">
+      <class name="TestPkg.HomeTest">
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="headTxt()[pri:1, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="headTxt" finished-at="2025-12-23T11:28:33 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- headTxt -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=headTxt status=SUCCESS method=HomeTest.headTxt()[pri:1, instance:TestPkg.HomeTest@4e08711f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="titleVerify()[pri:2, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="titleVerify" finished-at="2025-12-23T11:28:33 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerify -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerify status=SUCCESS method=HomeTest.titleVerify()[pri:2, instance:TestPkg.HomeTest@4e08711f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="handleDropdown()[pri:3, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="handleDropdown" finished-at="2025-12-23T11:28:33 IST" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleDropdown -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=handleDropdown status=SUCCESS method=HomeTest.handleDropdown()[pri:3, instance:TestPkg.HomeTest@4e08711f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="addToCartClick()[pri:4, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="addToCartClick" finished-at="2025-12-23T11:28:33 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartClick -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.HomeTest@4e08711f]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addToCartClick status=SUCCESS method=HomeTest.addToCartClick()[pri:4, instance:TestPkg.HomeTest@4e08711f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- TestPkg.HomeTest -->
+      <class name="TestPkg.CartTest">
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="CartClick()[pri:1, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="CartClick" finished-at="2025-12-23T11:28:33 IST" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CartClick -->
+        <test-method signature="verify()[pri:2, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="verify" finished-at="2025-12-23T11:28:33 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CartClick status=SUCCESS method=CartTest.CartClick()[pri:1, instance:TestPkg.CartTest@bcec361] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method signature="checkoutClick()[pri:3, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="checkoutClick" finished-at="2025-12-23T11:28:33 IST" duration-ms="47" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutClick -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verify status=SUCCESS method=CartTest.verify()[pri:2, instance:TestPkg.CartTest@bcec361] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.CartTest@bcec361]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutClick status=SUCCESS method=CartTest.checkoutClick()[pri:3, instance:TestPkg.CartTest@bcec361] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- TestPkg.CartTest -->
+      <class name="TestPkg.FormFillTest">
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:33 IST" name="perform" finished-at="2025-12-23T11:28:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="fillUp()[pri:1, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:33 IST" name="fillUp" finished-at="2025-12-23T11:28:34 IST" duration-ms="1170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillUp -->
+        <test-method signature="clk()[pri:2, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:34 IST" name="clk" finished-at="2025-12-23T11:28:39 IST" duration-ms="4543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clk -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:34 IST" name="browserClose" finished-at="2025-12-23T11:28:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillUp status=SUCCESS method=FormFillTest.fillUp()[pri:1, instance:TestPkg.FormFillTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:34 IST" name="perform" finished-at="2025-12-23T11:28:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.FormFillTest@26794848]" started-at="2025-12-23T11:28:39 IST" name="browserClose" finished-at="2025-12-23T11:28:39 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clk status=SUCCESS method=FormFillTest.clk()[pri:2, instance:TestPkg.FormFillTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- TestPkg.FormFillTest -->
+      <class name="TestPkg.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestPkg.LoginTest@7c6908d7]" started-at="2025-12-23T11:28:27 IST" name="setUp" finished-at="2025-12-23T11:28:29 IST" duration-ms="2051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="perform()[pri:0, instance:TestPkg.LoginTest@7c6908d7]" started-at="2025-12-23T11:28:29 IST" name="perform" finished-at="2025-12-23T11:28:29 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- perform -->
+        <test-method signature="loginTest()[pri:0, instance:TestPkg.LoginTest@7c6908d7]" started-at="2025-12-23T11:28:29 IST" name="loginTest" finished-at="2025-12-23T11:28:33 IST" duration-ms="3283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:TestPkg.LoginTest@7c6908d7]" started-at="2025-12-23T11:28:33 IST" name="browserClose" finished-at="2025-12-23T11:28:33 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest()[pri:0, instance:TestPkg.LoginTest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="kill()[pri:0, instance:TestPkg.LoginTest@7c6908d7]" started-at="2025-12-23T11:28:39 IST" name="kill" finished-at="2025-12-23T11:28:40 IST" duration-ms="848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kill -->
+      </class> <!-- TestPkg.LoginTest -->
+    </test> <!-- saucedemo -->
+  </suite> <!-- Suite -->
+</testng-results>

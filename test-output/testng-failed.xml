@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="saucedemo(failed)">
+    <classes>
+      <class name="TestPkg.FormFillTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="perform"/>
+          <include name="browserClose"/>
+          <include name="fillUp"/>
+          <include name="kill"/>
+          <include name="clk"/>
+        </methods>
+      </class> <!-- TestPkg.FormFillTest -->
+      <class name="TestPkg.CartTest">
+        <methods>
+          <include name="CartClick"/>
+          <include name="setUp"/>
+          <include name="perform"/>
+          <include name="browserClose"/>
+          <include name="checkoutClick"/>
+          <include name="kill"/>
+        </methods>
+      </class> <!-- TestPkg.CartTest -->
+    </classes>
+  </test> <!-- saucedemo(failed) -->
+</suite> <!-- Failed suite [Suite] -->
